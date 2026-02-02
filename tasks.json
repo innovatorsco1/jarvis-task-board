@@ -1,0 +1,38 @@
+{
+  "pending": [
+    {
+      "id": 2,
+      "task": "Completar extracción de facturas y crear Google Sheets",
+      "created": "2026-02-01T21:39:00-05:00",
+      "priority": "medium",
+      "context": "Quedó pendiente de la sesión anterior - encontrados 10 emails con ZIPs de facturas"
+    }
+  ],
+  "completed": [
+    {
+      "id": 104,
+      "task": "Instalar y configurar Claude Code",
+      "completed": "2026-02-02T08:15:00-05:00",
+      "notes": "v2.1.29 instalado, autenticado con proyectos.innovaitors@gmail.com (Claude Max), modelo Opus 4.5"
+    },
+    {
+      "id": 103,
+      "task": "Clonar y ejecutar Promptotyper en local",
+      "completed": "2026-02-02T07:03:00-05:00",
+      "notes": "PostgreSQL instalado, BD configurada, app corriendo en http://localhost:3000"
+    },
+    {
+      "id": 102,
+      "task": "Configurar Google Workspace OAuth",
+      "completed": "2026-02-01T21:36:00-05:00",
+      "notes": "APIs habilitadas: Gmail, Calendar, Drive, Docs, Sheets, Contacts, Forms, Looker Studio, Slides"
+    },
+    {
+      "id": 101,
+      "task": "Cambiar modelo por defecto a Claude Opus 4.5",
+      "completed": "2026-02-01T20:00:00-05:00",
+      "notes": "Configuración actualizada exitosamente"
+    }
+  ],
+  "lastUpdated": "2026-02-02T08:15:00-05:00"
+}
